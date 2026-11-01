@@ -1,0 +1,30 @@
+# racine.cnf : configuration de l'AC racine (hors ligne)
+[ ca ]
+default_ca = CA_racine
+
+[ CA_racine ]
+dir               = ./racine
+database          = $dir/index.txt
+new_certs_dir     = $dir/newcerts
+serial            = $dir/serial
+crlnumber         = $dir/crlnumber
+private_key       = $dir/racine.key
+certificate       = $dir/racine.crt
+default_md        = sha384
+default_crl_days  = 30
+policy            = policy_tp
+copy_extensions   = none
+unique_subject    = no
+
+[ policy_tp ]
+countryName       = optional
+organizationName  = optional
+commonName        = supplied
+
+# Extensions appliquees a l'AC intermediaire
+[ ext_inter ]
+basicConstraints       = critical, CA:TRUE, pathlen:0
+keyUsage               = critical, keyCertSign, cRLSign
+subjectKeyIdentifier   = hash
+authorityKeyIdentifier = keyid:always
+nameConstraints        = critical, permitted;DNS:tp.local

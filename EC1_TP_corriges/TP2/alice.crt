@@ -1,0 +1,50 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number: 4097 (0x1001)
+        Signature Algorithm: ecdsa-with-SHA256
+        Issuer: C=BF, O=Universite TP, CN=Intermediaire TP
+        Validity
+            Not Before: Oct 31 23:19:01 2026 GMT
+            Not After : Jan 29 23:19:01 2027 GMT
+        Subject: CN=alice@tp.local
+        Subject Public Key Info:
+            Public Key Algorithm: id-ecPublicKey
+                Public-Key: (256 bit)
+                pub:
+                    04:16:93:0e:29:7e:4a:97:48:d6:5c:3e:d6:23:85:
+                    54:f8:b2:a8:80:3a:b3:1b:e5:f6:46:81:b4:fa:4f:
+                    c3:23:c1:34:58:ae:04:a5:15:23:7c:ea:47:f3:24:
+                    d6:c1:c6:6e:e9:e1:06:3a:3b:bd:0a:eb:d8:db:db:
+                    d2:c3:8a:c1:84
+                ASN1 OID: prime256v1
+                NIST CURVE: P-256
+        X509v3 extensions:
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            X509v3 Key Usage: critical
+                Digital Signature
+            X509v3 Extended Key Usage: 
+                TLS Web Client Authentication
+            X509v3 Subject Key Identifier: 
+                0E:0D:CF:BB:34:DC:92:D8:E5:B3:C1:B0:98:B7:9B:A7:49:77:57:E1
+            X509v3 Authority Key Identifier: 
+                36:89:B9:4F:F3:72:92:6C:A8:14:84:F9:4D:09:74:7A:CE:8D:A6:58
+    Signature Algorithm: ecdsa-with-SHA256
+    Signature Value:
+        30:45:02:21:00:ed:a8:95:b3:c8:52:11:e3:57:31:ec:47:03:
+        b4:45:da:f0:d8:bb:1a:1f:bd:21:0f:b0:b2:19:2e:b3:74:27:
+        21:02:20:76:ef:71:cd:3e:8a:39:6c:2f:0f:0f:59:69:f0:d6:
+        be:1a:7e:e7:ad:7d:c8:02:3b:49:a9:72:59:cb:a8:ed:6b
+-----BEGIN CERTIFICATE-----
+MIIBvjCCAWSgAwIBAgICEAEwCgYIKoZIzj0EAwIwQDELMAkGA1UEBhMCQkYxFjAU
+BgNVBAoMDVVuaXZlcnNpdGUgVFAxGTAXBgNVBAMMEEludGVybWVkaWFpcmUgVFAw
+HhcNMjYxMDMxMjMxOTAxWhcNMjcwMTI5MjMxOTAxWjAZMRcwFQYDVQQDDA5hbGlj
+ZUB0cC5sb2NhbDBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABBaTDil+SpdI1lw+
+1iOFVPiyqIA6sxvl9kaBtPpPwyPBNFiuBKUVI3zqR/Mk1sHGbunhBjo7vQrr2Nvb
+0sOKwYSjdTBzMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQM
+MAoGCCsGAQUFBwMCMB0GA1UdDgQWBBQODc+7NNyS2OWzwbCYt5unSXdX4TAfBgNV
+HSMEGDAWgBQ2iblP83KSbKgUhPlNCXR6zo2mWDAKBggqhkjOPQQDAgNIADBFAiEA
+7aiVs8hSEeNXMexHA7RF2vDYuxofvSEPsLIZLrN0JyECIHbvcc0+ijlsLw8PWWnw
+1r4afuetfcgCO0mpclnLqO1r
+-----END CERTIFICATE-----

@@ -1,0 +1,53 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number: 4096 (0x1000)
+        Signature Algorithm: ecdsa-with-SHA256
+        Issuer: C=BF, O=Universite TP, CN=Intermediaire TP
+        Validity
+            Not Before: Oct 31 23:19:01 2026 GMT
+            Not After : Jan 29 23:19:01 2027 GMT
+        Subject: CN=www.tp.local
+        Subject Public Key Info:
+            Public Key Algorithm: id-ecPublicKey
+                Public-Key: (256 bit)
+                pub:
+                    04:49:39:62:6e:47:ca:c7:4a:3d:ad:84:eb:f7:b2:
+                    1a:d8:67:3c:bf:ba:77:d3:5d:6f:da:d6:5d:ae:b6:
+                    b8:71:d3:d3:c6:14:a6:1f:73:c6:04:7c:fe:6a:70:
+                    e6:58:89:f4:9c:5a:15:a8:c7:21:f3:ac:b7:a1:b3:
+                    0f:34:cd:ca:71
+                ASN1 OID: prime256v1
+                NIST CURVE: P-256
+        X509v3 extensions:
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            X509v3 Key Usage: critical
+                Digital Signature
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication
+            X509v3 Subject Key Identifier: 
+                32:E7:E9:BA:56:A4:32:66:5B:B0:04:8A:5B:2E:94:A8:C3:35:50:D1
+            X509v3 Authority Key Identifier: 
+                36:89:B9:4F:F3:72:92:6C:A8:14:84:F9:4D:09:74:7A:CE:8D:A6:58
+            X509v3 Subject Alternative Name: 
+                DNS:www.tp.local, DNS:tp.local
+    Signature Algorithm: ecdsa-with-SHA256
+    Signature Value:
+        30:45:02:20:11:38:dc:de:b5:35:e1:e8:a9:ab:fa:67:eb:48:
+        6c:9f:b7:e0:cd:c5:f4:73:e7:76:58:30:78:d0:97:dd:bd:ee:
+        02:21:00:dc:df:1d:c5:10:87:2d:7e:ec:5d:c5:9c:ea:fe:7c:
+        54:6f:2f:76:99:92:ff:f0:01:46:5a:74:af:3a:e3:b1:46
+-----BEGIN CERTIFICATE-----
+MIIB4TCCAYegAwIBAgICEAAwCgYIKoZIzj0EAwIwQDELMAkGA1UEBhMCQkYxFjAU
+BgNVBAoMDVVuaXZlcnNpdGUgVFAxGTAXBgNVBAMMEEludGVybWVkaWFpcmUgVFAw
+HhcNMjYxMDMxMjMxOTAxWhcNMjcwMTI5MjMxOTAxWjAXMRUwEwYDVQQDDAx3d3cu
+dHAubG9jYWwwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARJOWJuR8rHSj2thOv3
+shrYZzy/unfTXW/a1l2utrhx09PGFKYfc8YEfP5qcOZYifScWhWoxyHzrLehsw80
+zcpxo4GZMIGWMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQM
+MAoGCCsGAQUFBwMBMB0GA1UdDgQWBBQy5+m6VqQyZluwBIpbLpSowzVQ0TAfBgNV
+HSMEGDAWgBQ2iblP83KSbKgUhPlNCXR6zo2mWDAhBgNVHREEGjAYggx3d3cudHAu
+bG9jYWyCCHRwLmxvY2FsMAoGCCqGSM49BAMCA0gAMEUCIBE43N61NeHoqav6Z+tI
+bJ+34M3F9HPndlgweNCX3b3uAiEA3N8dxRCHLX7sXcWc6v58VG8vdpmS//ABRlp0
+rzrjsUY=
+-----END CERTIFICATE-----

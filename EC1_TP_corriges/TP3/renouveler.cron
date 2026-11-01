@@ -1,0 +1,2 @@
+# /etc/cron.d/renouveler : execution quotidienne a 03h15 ; le script ne renouvelle que sous 30 jours
+15 3 * * * root PKI=/opt/pki /opt/pki/renouveler.sh >> /var/log/renouveler.log 2>&1

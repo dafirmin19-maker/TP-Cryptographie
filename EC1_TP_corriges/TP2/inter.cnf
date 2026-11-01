@@ -1,0 +1,49 @@
+# inter.cnf : configuration de l'AC intermediaire (en ligne)
+[ ca ]
+default_ca = CA_inter
+
+[ CA_inter ]
+dir               = ./inter
+database          = $dir/index.txt
+new_certs_dir     = $dir/newcerts
+serial            = $dir/serial
+crlnumber         = $dir/crlnumber
+private_key       = $dir/inter.key
+certificate       = $dir/inter.crt
+default_md        = sha256
+default_crl_days  = 7
+policy            = policy_tp
+copy_extensions   = none
+unique_subject    = no
+
+[ policy_tp ]
+countryName       = optional
+organizationName  = optional
+commonName        = supplied
+
+# Certificat de serveur TLS
+[ ext_serveur ]
+basicConstraints       = critical, CA:FALSE
+keyUsage               = critical, digitalSignature
+extendedKeyUsage       = serverAuth
+subjectKeyIdentifier   = hash
+authorityKeyIdentifier = keyid:always
+subjectAltName         = DNS:www.tp.local, DNS:tp.local
+
+# Certificat de client TLS
+[ ext_client ]
+basicConstraints       = critical, CA:FALSE
+keyUsage               = critical, digitalSignature
+extendedKeyUsage       = clientAuth
+subjectKeyIdentifier   = hash
+authorityKeyIdentifier = keyid:always
+
+# Etape 5 : l'AC signe un nom hors du domaine autorise
+# (la validation, elle, doit echouer a cause des contraintes de nom)
+[ ext_exemple ]
+basicConstraints       = critical, CA:FALSE
+keyUsage               = critical, digitalSignature
+extendedKeyUsage       = serverAuth
+subjectKeyIdentifier   = hash
+authorityKeyIdentifier = keyid:always
+subjectAltName         = DNS:www.example.com
